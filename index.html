@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop Điện Thoại Huy Hoàng</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f2f2f2;
+        }
+
+        header {
+            background: linear-gradient(90deg, #000, #333);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 50px 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 150px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            color: red;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        button {
+            background: black;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: red;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Shop Điện Thoại Huy Hoàng
+</header>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1695048133142-1a20484eec1b" alt="iPhone 15">
+        <h3>iPhone 15</h3>
+        <div class="price">20.000.000đ</div>
+        <button>Mua ngay</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1678911820864-e2c5674f4b7e" alt="Samsung S24">
+        <h3>Samsung S24</h3>
+        <div class="price">18.000.000đ</div>
+        <button>Mua ngay</button>
+    </div>
+
+</div>
+
+</body>
+</html>
